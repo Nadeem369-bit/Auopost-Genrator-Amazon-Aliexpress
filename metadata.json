@@ -1,0 +1,6 @@
+{
+  "name": "Affiliate Blog Package Generator",
+  "description": "An expert blog post and affiliate package generator that produces warm, humanized articles nested with natural links, optimized titles, meta tags, and image prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
